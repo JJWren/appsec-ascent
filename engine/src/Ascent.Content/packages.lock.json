@@ -4,9 +4,9 @@
     "net10.0": {
       "LateApexEarlySpeed.Json.Schema": {
         "type": "Direct",
-        "requested": "[4.2.0, )",
-        "resolved": "4.2.0",
-        "contentHash": "wxJkGi1OWV5FM7vAC/J0Ny68GHPTW6XZJOytLdyrSxcFQQkvTe6qKj/ulRNOfGBioSaWZQMs8VpwkHObXDwU5g==",
+        "requested": "[5.0.2, )",
+        "resolved": "5.0.2",
+        "contentHash": "pJ69+sSOOgT6O+lhsZ52uhm1prk5sDOeQcWOT6up/bfMfqeQcYV95Uso1nCiL9YxgTV4iqEtMgC6VfJ+iq5irQ==",
         "dependencies": {
           "LateApexEarlySpeed.Nullability.Generic": "1.0.4",
           "Microsoft.Extensions.Http": "3.1.0"
@@ -14,15 +14,15 @@
       },
       "Markdig": {
         "type": "Direct",
-        "requested": "[1.4.0, )",
-        "resolved": "1.4.0",
-        "contentHash": "lLhaiI/mNDTNzgLqnmknhf4LjgTqOAyjx5+GNz0X3AxYMxUhmFppF2WVMdER+SDqwhE5wUF1pzs/cuLwFxs7xA=="
+        "requested": "[1.8.0, )",
+        "resolved": "1.8.0",
+        "contentHash": "FSbvOVANd1gIM1kPUaMnAQra4kxmvy/OVj3tS7ZpijDH5rk8Hs253y7aMpmQwGy8myOXM/a6VMcACu45hzP/OQ=="
       },
       "YamlDotNet": {
         "type": "Direct",
-        "requested": "[18.1.0, )",
-        "resolved": "18.1.0",
-        "contentHash": "5K+9KFg2TdTl7VXv88Qzi/0lqK6JFoNP3lRuImPYGRV7K/QYklDyTrj4+A+KAki1JsQi6qKY+hDyY7d6WRqjrw=="
+        "requested": "[18.1.2, )",
+        "resolved": "18.1.2",
+        "contentHash": "tICOyA2dfHxfaz1zYUQuos988sMUk/EMjmZ+BR97Y0I6vdjwSdAsIiZM5ev8abxYc+8Sbej1mYCYT2J3sjJ98w=="
       },
       "LateApexEarlySpeed.Nullability.Generic": {
         "type": "Transitive",
